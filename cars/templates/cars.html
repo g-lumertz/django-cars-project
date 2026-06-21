@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>APP de Carros</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+
+    {% block content %}
+    <body>
+        {% for car in cars %}
+            <h3>{{car.brand}} - {{car.model}} - {{car.factory_year}}</h3>
+        {% endfor %}
+    </body>
+    {% endblock %}
+</html>
